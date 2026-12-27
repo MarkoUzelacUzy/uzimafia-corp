@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UZIMAFIA.CORP — Free Open Community for a More Useful Web</title>
+  <meta name="description" content="UZIMAFIA.CORP is a free open community building a more useful web. We share practical tools, websites, and ideas anyone can use. Build in public.">
+  <meta name="keywords" content="UZIMAFIA, open web, useful tools, open community, web builders, decentralized identity, did:web">
+  <meta name="author" content="UZIMAFIA.CORP">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://uzimafia.corp/">
+  <meta property="og:title" content="UZIMAFIA.CORP — Free Open Community for a More Useful Web">
+  <meta property="og:description" content="A free building society for people who make the web more useful. Tools, sites, and portable identity.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uzimafia.corp/">
+  <meta property="og:site_name" content="UZIMAFIA.CORP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UZIMAFIA.CORP — Free Open Community for a More Useful Web">
+  <meta name="twitter:description" content="Free open community building a more useful web. Share tools and sites anyone can use.">
+  <meta name="theme-color" content="#0c0b09">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "UZIMAFIA.CORP",
+    "url": "https://uzimafia.corp",
+    "description": "Free open community for making the web more useful.",
+    "sameAs": ["https://x.com/uzimafiacorp"]
+  }
+  </script>
+  <style>
+    :root { --ink:#0c0b09; --bone:#efe6d6; --gold:#c4a15a; --muted:#a39886; --line:#2a261f; --panel:#141210; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--ink); color: var(--bone); line-height: 1.6; }
+    header { border-bottom: 1px solid var(--line); }
+    nav { max-width: 1100px; margin: 0 auto; padding: 1rem 1.25rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.4rem; letter-spacing: 0.02em; color: var(--bone); text-decoration: none; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; }
+    nav a:hover { color: var(--bone); }
+    main { max-width: 1100px; margin: 0 auto; padding: 4rem 1.25rem; }
+    h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1.05; font-weight: 500; margin-bottom: 1rem; }
+    .kicker { color: var(--gold); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.75rem; }
+    .lead { max-width: 38rem; color: var(--muted); font-size: 1.15rem; margin-bottom: 2rem; }
+    .btn { display: inline-block; background: var(--gold); color: var(--ink); padding: 0.75rem 1.25rem; text-decoration: none; border-radius: 0.4rem; font-weight: 500; margin-right: 0.75rem; }
+    .btn-outline { background: transparent; border: 1px solid var(--line); color: var(--bone); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+    .card { border: 1px solid var(--line); padding: 1.5rem; background: var(--panel); }
+    .card h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 4rem; padding: 2rem 1.25rem; text-align: center; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="/">UZIMAFIA.CORP</a>
+      <div>
+        <a href="#about">About</a>
+        <a href="#directory">Directory</a>
+        <a href="#identity">Identity</a>
+        <a href="https://x.com/uzimafiacorp">X</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <p class="kicker">Free open community</p>
+    <h1>A building society for a more useful web.</h1>
+    <p class="lead">UZIMAFIA.CORP collects websites and tools worth keeping, and shows how to prove a listing without handing over a password.</p>
+    <a class="btn" href="#directory">Browse the directory</a>
+    <a class="btn btn-outline" href="https://x.com/uzimafiacorp">Join on X</a>
+    <div class="grid" id="about">
+      <article class="card">
+        <h2>Open</h2>
+        <p>Anyone can list a site or a tool. No membership fee, no gatekeeper login.</p>
+      </article>
+      <article class="card">
+        <h2>Useful</h2>
+        <p>We keep things people actually open: references, libraries, and small utilities.</p>
+      </article>
+      <article class="card" id="identity">
+        <h2>Portable</h2>
+        <p>Identity is a credential you hold, not an account we own. Start with did:web.</p>
+      </article>
+    </div>
+    <section id="directory" style="margin-top: 4rem;">
+      <h2 style="font-size: 2rem; margin-bottom: 1rem;">Tools worth opening</h2>
+      <ul style="list-style: none;">
+        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--line);"><a href="https://www.w3.org/TR/did-1.1/" style="color: var(--bone);">W3C DID Core</a> — The identifier format.</li>
+        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--line);"><a href="https://walt.id" style="color: var(--bone);">walt.id</a> — Open issuer, wallet, and verifier.</li>
+        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--line);"><a href="https://developer.mozilla.org/" style="color: var(--bone);">MDN Web Docs</a> — The public reference for the web platform.</li>
+        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--line);"><a href="https://letsencrypt.org/" style="color: var(--bone);">Let's Encrypt</a> — Free certificates for HTTPS.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>A free open community. Not a government identity provider.</p>
+    <p style="margin-top: 0.5rem;">Build the useful web.</p>
+  </footer>
+</body>
+</html>
